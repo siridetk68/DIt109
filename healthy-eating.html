@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>การกินอาหารที่ดีต่อสุขภาพ - Healthy Eating Guide</title>
+    <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="healthy-eating.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-leaf"></i>
+                <h2>อาหารเพื่อสุขภาพ</h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">หน้าแรก</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#benefits" class="nav-link">ประโยชน์</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#food-groups" class="nav-link">กลุ่มอาหาร</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#tips" class="nav-link">เคล็ดลับ</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#recipes" class="nav-link">เมนูแนะนำ</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">กินดี มีสุข</h1>
+                <p class="hero-subtitle">การกินอาหารที่ดีต่อสุขภาพคือกุญแจสำคัญสู่ชีวิตที่มีคุณภาพ</p>
+                <p class="hero-description">เรียนรู้วิธีการเลือกรับประทานอาหารที่เหมาะสม เพื่อสุขภาพร่างกายที่แข็งแรงและจิตใจที่แจ่มใส</p>
+                <div class="hero-buttons">
+                    <a href="#benefits" class="btn btn-primary">เริ่มต้นเรียนรู้</a>
+                    <a href="#tips" class="btn btn-secondary">เคล็ดลับสุขภาพ</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="floating-icon">
+                    <i class="fas fa-apple-alt"></i>
+                </div>
+                <div class="floating-icon">
+                    <i class="fas fa-carrot"></i>
+                </div>
+                <div class="floating-icon">
+                    <i class="fas fa-fish"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section id="benefits" class="benefits">
+        <div class="container">
+            <h2 class="section-title">ประโยชน์ของการกินอาหารเพื่อสุขภาพ</h2>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>สุขภาพหัวใจดี</h3>
+                    <p>อาหารที่มีประโยชน์ช่วยลดความเสี่ยงของโรคหัวใจและหลอดเลือด ทำให้ระบบไหลเวียนเลือดทำงานได้ดีขึ้น</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>สมองทำงานดี</h3>
+                    <p>สารอาหารที่จำเป็นช่วยบำรุงสมอง เพิ่มความจำ และช่วยให้มีสมาธิในการทำงานมากขึ้น</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-weight"></i>
+                    </div>
+                    <h3>ควบคุมน้ำหนัก</h3>
+                    <p>การเลือกรับประทานอาหารที่เหมาะสมช่วยควบคุมน้ำหนักให้อยู่ในเกณฑ์ปกติและลดไขมันส่วนเกิน</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>ภูมิคุ้มกันแข็งแรง</h3>
+                    <p>วิตามินและแร่ธาตุช่วยเสริมสร้างระบบภูมิคุ้มกัน ทำให้ร่างกายต่อสู้กับโรคได้ดีขึ้น</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>พลังงานเพิ่มขึ้น</h3>
+                    <p>อาหารที่มีคุณค่าทางโภชนาการให้พลังงานที่ยั่งยืน ทำให้รู้สึกกระปรี้กระเปร่าตลอดวัน</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-smile"></i>
+                    </div>
+                    <h3>อารมณ์ดีขึ้น</h3>
+                    <p>อาหารที่ดีต่อสุขภาพช่วยปรับสมดุลของสารเคมีในสมอง ทำให้อารมณ์ดีและลดความเครียด</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Food Groups Section -->
+    <section id="food-groups" class="food-groups">
+        <div class="container">
+            <h2 class="section-title">กลุ่มอาหารที่สำคัญ</h2>
+            <div class="food-grid">
+                <div class="food-card">
+                    <div class="food-image fruits">
+                        <i class="fas fa-apple-alt"></i>
+                    </div>
+                    <div class="food-content">
+                        <h3>ผลไม้</h3>
+                        <p>อุดมไปด้วยวิตามิน ไฟเบอร์ และสารต้านอนุมูลอิสระ ควรรับประทานวันละ 2-3 ส่วน</p>
+                        <ul class="food-list">
+                            <li><i class="fas fa-check"></i> แอปเปิ้ล</li>
+                            <li><i class="fas fa-check"></i> ส้ม</li>
+                            <li><i class="fas fa-check"></i> กล้วย</li>
+                            <li><i class="fas fa-check"></i> เบอร์รี่</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="food-card">
+                    <div class="food-image vegetables">
+                        <i class="fas fa-carrot"></i>
+                    </div>
+                    <div class="food-content">
+                        <h3>ผัก</h3>
+                        <p>มีวิตามิน แร่ธาตุ และไฟเบอร์สูง ควรรับประทานให้หลากหลายสีวันละ 3-5 ส่วน</p>
+                        <ul class="food-list">
+                            <li><i class="fas fa-check"></i> ผักใบเขียว</li>
+                            <li><i class="fas fa-check"></i> แครอท</li>
+                            <li><i class="fas fa-check"></i> บร็อคโคลี</li>
+                            <li><i class="fas fa-check"></i> มะเขือเทศ</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="food-card">
+                    <div class="food-image proteins">
+                        <i class="fas fa-drumstick-bite"></i>
+                    </div>
+                    <div class="food-content">
+                        <h3>โปรตีน</h3>
+                        <p>จำเป็นสำหรับการสร้างและซ่อมแซมเนื้อเยื่อ ควรเลือกรับประทานโปรตีนคุณภาพดี</p>
+                        <ul class="food-list">
+                            <li><i class="fas fa-check"></i> เนื้อสัตว์ไม่ติดมัน</li>
+                            <li><i class="fas fa-check"></i> ปลา</li>
+                            <li><i class="fas fa-check"></i> ไข่</li>
+                            <li><i class="fas fa-check"></i> ถั่วและเมล็ดพืช</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="food-card">
+                    <div class="food-image grains">
+                        <i class="fas fa-bread-slice"></i>
+                    </div>
+                    <div class="food-content">
+                        <h3>คาร์โบไฮเดรต</h3>
+                        <p>ให้พลังงานแก่ร่างกาย ควรเลือกรับประทานคาร์โบไฮเดรตเชิงซ้อนจากธัญพืชไม่ขัดสี</p>
+                        <ul class="food-list">
+                            <li><i class="fas fa-check"></i> ข้าวกล้อง</li>
+                            <li><i class="fas fa-check"></i> ขนมปังโฮลวีท</li>
+                            <li><i class="fas fa-check"></i> ข้าวโอ๊ต</li>
+                            <li><i class="fas fa-check"></i> ควินัว</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="food-card">
+                    <div class="food-image dairy">
+                        <i class="fas fa-cheese"></i>
+                    </div>
+                    <div class="food-content">
+                        <h3>ผลิตภัณฑ์นม</h3>
+                        <p>อุดมไปด้วยแคลเซียมและโปรตีน ช่วยเสริมสร้างกระดูกและฟันให้แข็งแรง</p>
+                        <ul class="food-list">
+                            <li><i class="fas fa-check"></i> นม</li>
+                            <li><i class="fas fa-check"></i> โยเกิร์ต</li>
+                            <li><i class="fas fa-check"></i> ชีส</li>
+                            <li><i class="fas fa-check"></i> นมถั่วเหลือง</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="food-card">
+                    <div class="food-image healthy-fats">
+                        <i class="fas fa-seedling"></i>
+                    </div>
+                    <div class="food-content">
+                        <h3>ไขมันดี</h3>
+                        <p>จำเป็นสำหรับการดูดซึมวิตามินและสุขภาพหัวใจ ควรเลือกรับประทานไขมันไม่อิ่มตัว</p>
+                        <ul class="food-list">
+                            <li><i class="fas fa-check"></i> อะโวคาโด</li>
+                            <li><i class="fas fa-check"></i> น้ำมันมะกอก</li>
+                            <li><i class="fas fa-check"></i> ถั่วเปลือกแข็ง</li>
+                            <li><i class="fas fa-check"></i> ปลาที่มีไขมัน</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tips Section -->
+    <section id="tips" class="tips">
+        <div class="container">
+            <h2 class="section-title">เคล็ดลับการกินอาหารเพื่อสุขภาพ</h2>
+            <div class="tips-container">
+                <div class="tip-item">
+                    <div class="tip-number">01</div>
+                    <div class="tip-content">
+                        <h3>ดื่มน้ำให้เพียงพอ</h3>
+                        <p>ดื่มน้ำอย่างน้อย 8 แก้วต่อวัน เพื่อช่วยให้ระบบต่างๆ ในร่างกายทำงานได้ดี และช่วยให้ผิวพรรณชุ่มชื้น</p>
+                    </div>
+                </div>
+                <div class="tip-item">
+                    <div class="tip-number">02</div>
+                    <div class="tip-content">
+                        <h3>รับประทานอาหารให้หลากหลาย</h3>
+                        <p>เลือกรับประทานอาหารจากทุกกลุ่มอาหารในแต่ละวัน เพื่อให้ได้รับสารอาหารที่ครบถ้วน</p>
+                    </div>
+                </div>
+                <div class="tip-item">
+                    <div class="tip-number">03</div>
+                    <div class="tip-content">
+                        <h3>ควบคุมปริมาณอาหาร</h3>
+                        <p>รับประทานอาหารในปริมาณที่เหมาะสม ใช้จานขนาดเล็กและแบ่งอาหารเป็นมื้อเล็กๆ หลายมื้อ</p>
+                    </div>
+                </div>
+                <div class="tip-item">
+                    <div class="tip-number">04</div>
+                    <div class="tip-content">
+                        <h3>ลดอาหารแปรรูป</h3>
+                        <p>หลีกเลี่ยงอาหารแปรรูปที่มีโซเดียม น้ำตาล และไขมันอิ่มตัวสูง เลือกรับประทานอาหารสดใหม่แทน</p>
+                    </div>
+                </div>
+                <div class="tip-item">
+                    <div class="tip-number">05</div>
+                    <div class="tip-content">
+                        <h3>เพิ่มไฟเบอร์</h3>
+                        <p>รับประทานอาหารที่มีไฟเบอร์สูง เช่น ผัก ผลไม้ และธัญพืช เพื่อช่วยในการย่อยอาหารและลดคอเลสเตอรอล</p>
+                    </div>
+                </div>
+                <div class="tip-item">
+                    <div class="tip-number">06</div>
+                    <div class="tip-content">
+                        <h3>รับประทานอาหารเช้า</h3>
+                        <p>อาหารเช้าที่มีประโยชน์ช่วยให้พลังงานและช่วยควบคุมความอยากอาหารตลอดทั้งวัน</p>
+                    </div>
+                </div>
+                <div class="tip-item">
+                    <div class="tip-number">07</div>
+                    <div class="tip-content">
+                        <h3>อ่านฉลากอาหาร</h3>
+                        <p>ตรวจสอบข้อมูลโภชนาการบนฉลากอาหาร เพื่อเลือกผลิตภัณฑ์ที่มีประโยชน์ต่อสุขภาพ</p>
+                    </div>
+                </div>
+                <div class="tip-item">
+                    <div class="tip-number">08</div>
+                    <div class="tip-content">
+                        <h3>ปรุงอาหารด้วยวิธีที่ดีต่อสุขภาพ</h3>
+                        <p>เลือกวิธีการปรุงอาหารที่ใช้น้ำมันน้อย เช่น นึ่ง ต้ม ย่าง หรืออบ แทนการทอด</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recipes Section -->
+    <section id="recipes" class="recipes">
+        <div class="container">
+            <h2 class="section-title">เมนูอาหารเพื่อสุขภาพ</h2>
+            <div class="recipes-grid">
+                <div class="recipe-card">
+                    <div class="recipe-image">
+                        <i class="fas fa-bowl-rice"></i>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>สลัดผักรวม</h3>
+                        <p class="recipe-time"><i class="far fa-clock"></i> 15 นาที</p>
+                        <p class="recipe-description">สลัดผักสดหลากหลายชนิด พร้อมน้ำสลัดน้ำมันมะกอก</p>
+                        <div class="recipe-tags">
+                            <span class="tag">ผัก</span>
+                            <span class="tag">ไฟเบอร์สูง</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="recipe-card">
+                    <div class="recipe-image">
+                        <i class="fas fa-fish"></i>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>ปลาแซลมอนย่าง</h3>
+                        <p class="recipe-time"><i class="far fa-clock"></i> 25 นาที</p>
+                        <p class="recipe-description">ปลาแซลมอนย่างพร้อมผักนึ่ง อุดมไปด้วยโอเมก้า 3</p>
+                        <div class="recipe-tags">
+                            <span class="tag">โปรตีน</span>
+                            <span class="tag">โอเมก้า 3</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="recipe-card">
+                    <div class="recipe-image">
+                        <i class="fas fa-seedling"></i>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>ข้าวกล้องผัดผัก</h3>
+                        <p class="recipe-time"><i class="far fa-clock"></i> 20 นาที</p>
+                        <p class="recipe-description">ข้าวกล้องผัดกับผักหลากสี ปรุงรสอ่อนๆ</p>
+                        <div class="recipe-tags">
+                            <span class="tag">คาร์บ</span>
+                            <span class="tag">ไฟเบอร์</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="recipe-card">
+                    <div class="recipe-image">
+                        <i class="fas fa-blender"></i>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>สมูทตี้ผลไม้</h3>
+                        <p class="recipe-time"><i class="far fa-clock"></i> 5 นาที</p>
+                        <p class="recipe-description">สมูทตี้ผสมผลไม้และโยเกิร์ต อุดมไปด้วยวิตามิน</p>
+                        <div class="recipe-tags">
+                            <span class="tag">ผลไม้</span>
+                            <span class="tag">วิตามิน</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="recipe-card">
+                    <div class="recipe-image">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>สลัดควินัว</h3>
+                        <p class="recipe-time"><i class="far fa-clock"></i> 30 นาที</p>
+                        <p class="recipe-description">ควินัวผสมผักและถั่ว อุดมไปด้วยโปรตีนและไฟเบอร์</p>
+                        <div class="recipe-tags">
+                            <span class="tag">โปรตีน</span>
+                            <span class="tag">ไฟเบอร์</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="recipe-card">
+                    <div class="recipe-image">
+                        <i class="fas fa-drumstick-bite"></i>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>อกไก่ย่าง</h3>
+                        <p class="recipe-time"><i class="far fa-clock"></i> 20 นาที</p>
+                        <p class="recipe-description">อกไก่ย่างพร้อมผักนึ่ง โปรตีนสูงไขมันต่ำ</p>
+                        <div class="recipe-tags">
+                            <span class="tag">โปรตีน</span>
+                            <span class="tag">ไขมันต่ำ</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-leaf"></i> อาหารเพื่อสุขภาพ</h3>
+                    <p>เริ่มต้นการเดินทางสู่สุขภาพที่ดีด้วยการเลือกรับประทานอาหารที่เหมาะสม</p>
+                </div>
+                <div class="footer-section">
+                    <h4>ลิงก์ด่วน</h4>
+                    <ul>
+                        <li><a href="#home">หน้าแรก</a></li>
+                        <li><a href="#benefits">ประโยชน์</a></li>
+                        <li><a href="#food-groups">กลุ่มอาหาร</a></li>
+                        <li><a href="#tips">เคล็ดลับ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>ติดตามเรา</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 อาหารเพื่อสุขภาพ. สงวนลิขสิทธิ์.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="healthy-eating.js"></script>
+</body>
+</html>
+
